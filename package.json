@@ -1,0 +1,30 @@
+{
+  "name": "gmail-manager",
+  "version": "2.0.0",
+  "description": "Gmail Safe Cleanup — Scan, Classify, Tag",
+  "type": "module",
+  "scripts": {
+    "scan": "node src/scan.js",
+    "scan:incremental": "node src/scan.js --incremental",
+    "tag": "node src/tag.js",
+    "tag:apply": "node src/tag.js --apply",
+    "tag:all": "node src/tag.js --apply --all",
+    "tag:all:archive": "node src/tag.js --apply --all --archive",
+    "auto": "node src/auto.js",
+    "evaluate": "node src/evaluate.js",
+    "inbox": "node src/inbox.js",
+    "undo": "node src/undo.js",
+    "stats": "node src/stats.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "better-sqlite3": "^12.6.2",
+    "dotenv": "^17.2.4",
+    "googleapis": "^171.4.0",
+    "open": "^11.0.0",
+    "yaml": "^2.8.2"
+  }
+}
