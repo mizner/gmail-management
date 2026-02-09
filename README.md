@@ -25,7 +25,7 @@ All classifications are stored in a local SQLite database. A `rules.yaml` file i
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/youruser/gmail-manager.git
+git clone git@github.com:mizner/gmail-management.git
 cd gmail-manager
 npm install
 ```
